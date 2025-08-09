@@ -4,6 +4,7 @@ import {
   InfinityIcon,
   LinkIcon,
 } from "lucide-react";
+import { px } from "motion/react";
 import Image from "next/image";
 import React from "react";
 
@@ -21,7 +22,6 @@ import { UTM_PARAMS } from "@/config/site";
 import { addQueryParams } from "@/utils/url";
 
 import type { Project } from "../../types/projects";
-import { px } from "motion/react";
 
 export function ProjectItem({
   className,

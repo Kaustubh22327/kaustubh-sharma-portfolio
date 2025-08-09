@@ -6,6 +6,17 @@ export const USER = {
   gender: "male",
   avatar: "https://i.ibb.co/kZqsYx3/1727974334071.jpg",
   pronouns: "he/him",
+  dateCreated: "2024-01-01T00:00:00.000Z",
+  ogImage: "https://i.ibb.co/kZqsYx3/1727974334071.jpg",
+  bio: "Full Stack Developer and B.Tech IT student at IIIT Una.",
+  keywords: [
+    "Kaustubh Sharma",
+    "Full Stack Developer",
+    "Portfolio",
+    "React",
+    "Next.js",
+    "TypeScript",
+  ],
   flipSentences: [
     "Intern @ Culinda",
     "Full Stack Developer",
