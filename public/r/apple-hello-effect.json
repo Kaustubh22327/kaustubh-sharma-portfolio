@@ -1,0 +1,196 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kaustubh-sharma-resume",
+  "type": "registry:component",
+  "title": "Kaustubh Sharma - Resume",
+  "author": "Kaustubh Sharma <kaustubhsharma0504@gmail.com>",
+  "description": "Professional resume for Kaustubh Sharma - B.Tech Information Technology student and Full Stack Developer",
+  "dependencies": [
+    "react",
+    "typescript"
+  ],
+  "registryDependencies": [
+    "https://chanhdai.com/r/utils.json"
+  ],
+  "personalInfo": {
+    "name": "Kaustubh Sharma",
+    "course": "B.Tech - Information Technology",
+    "roll": "22327",
+    "phone": "+91-9079999623",
+    "email": "kaustubhsharma0504@gmail.com",
+    "github": "Kaustubh22327",
+    "linkedin": "kaustubh-sharma-748ab6246",
+    "leetcode": "infinite-karma",
+    "institute": "Indian Institute Of Information Technology, Una"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Information Technology",
+      "institute": "Indian Institute of Information Technology, Una",
+      "cgpa": "7.84 (Current)",
+      "year": "2022--Present"
+    },
+    {
+      "degree": "Senior Secondary (Class 12)",
+      "institute": "Mahaveer Public School, Jodhpur (CBSE)",
+      "percentage": "85.8%",
+      "year": "2021"
+    },
+    {
+      "degree": "Secondary (Class 10)",
+      "institute": "Mahaveer Public School, Jodhpur (CBSE)",
+      "percentage": "93%",
+      "year": "2019"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Culinda Inc.",
+      "position": "Full Stack Web Development Intern",
+      "location": "Remote",
+      "duration": "April 2025 - Present",
+      "achievements": [
+        "Improved and maintained job listing platform RecroidBot and MagixDB using Node.js, Supabase and FAST APIs, improving performance optimization, and user experience for 1000+ daily active users.",
+        "Implemented web design features and resolved critical bugs across backend systems and refactored 4000+ lines code to 650 lines of code, reducing main file code size by 84%, ensuring cross-browser compatibility and 90% uptime.",
+        "Facilitated daily scrum meetings with a team of 7 developers, utilizing Jira to track progress."
+      ]
+    },
+    {
+      "company": "Country Nutrition",
+      "position": "Full Stack Developer Intern",
+      "location": "Remote",
+      "duration": "October 2024 - December 2024",
+      "achievements": [
+        "Designed and developed a full-stack web application using the MERN stack, deploying the frontend on AWS S3 and the backend on AWS EC2, ensuring modular and scalable architecture.",
+        "Collaborated in an agile team environment to integrate product listings, user authentication, and order management features for enhanced performance and scalability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Janhit: Civic Report Platform",
+      "tech": "React.js, Node.js, Bootstrap, EmailJS, Vercel",
+      "duration": "March 2025 -- May 2025",
+      "links": {
+        "github": "https://github.com/Kaustubh22327/Janhit",
+        "live": "https://janhit.vercel.app/"
+      },
+      "achievements": [
+        "Engineered a full-stack React.js and Node.js civic application featuring real-time issue reporting, reducing citizen complaint submission time by 60% and infrastructure resolution time by 50%.",
+        "Built interactive and Efficient issue reporting interface with map integration and voting mechanisms, allowing users to mark problem locations and voting them hence reducing complaint time by 60% and resolving time up to 50%."
+      ]
+    },
+    {
+      "name": "KrishiConnect",
+      "tech": "MERN Stack, Tailwind CSS, Socket.IO, GeminiAPI, Stripe Integration",
+      "duration": "December 2024 - Present",
+      "links": {
+        "github": "https://github.com/Kaustubh22327/KrishiConnect"
+      },
+      "achievements": [
+        "Built a full-stack agricultural marketplace enabling real-time buyer-farmer interaction and direct crop purchases for 50M+ users. Integrated Gemini API for market analysis and added dynamic pricing, crop suggestions."
+      ]
+    },
+    {
+      "name": "BlockShard: Decentralized File Sharing and Storage Platform",
+      "tech": "Web3, Blockchain, IPFS, React.js",
+      "duration": "April 2024 - June 2024",
+      "links": {
+        "github": "https://github.com/Kaustubh22327/BlockShardFinal"
+      },
+      "achievements": [
+        "Constructed decentralized file sharing and storage platform using blockchain technology and IPFS, enhancing data security by 70% compared to traditional cloud storage solutions."
+      ]
+    }
+  ],
+  "technicalSkills": {
+    "programmingLanguages": [
+      "C",
+      "C++",
+      "JavaScript",
+      "Golang",
+      "Python"
+    ],
+    "coreSkills": [
+      "Data Structures",
+      "Algorithms",
+      "OOPS",
+      "DBMS",
+      "OS",
+      "Computer Networks",
+      "Linux Systems"
+    ],
+    "webDevelopment": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Supabase",
+      "Golang",
+      "FastAPI"
+    ],
+    "technologies": [
+      "MERN Stack",
+      "Gin",
+      "Fiber",
+      "Web Scraping",
+      "Supabase",
+      "Blockchain",
+      "IPFS",
+      "Docker",
+      "AWS (Basics)"
+    ],
+    "developerTools": [
+      "Git",
+      "GitHub",
+      "Supabase",
+      "Firebase",
+      "Postman",
+      "MongoDB",
+      "SQL",
+      "Redis"
+    ]
+  },
+  "keyCourses": {
+    "mathematics": [
+      "Linear Algebra",
+      "Basic Calculus",
+      "Discrete Mathematics",
+      "Probability & Random Processes"
+    ],
+    "informationTechnology": [
+      "Computer Networks",
+      "Computer Organisation",
+      "Operating Systems",
+      "Data Structures and Algorithms",
+      "Design and Analysis of Algorithms",
+      "Object Oriented Programming",
+      "Database Management Systems"
+    ]
+  },
+  "positionsOfResponsibility": [
+    {
+      "position": "Public Relations Head",
+      "organization": "EIC Club, IIIT Una",
+      "duration": "Nov 2023 -- Present",
+      "achievement": "Led outreach, managed communications, and boosted event participation by 30% through strategic PR initiatives."
+    }
+  ],
+  "achievements": [
+    "Solved 500+ problems on LeetCode with a 1590+ rating, ranking in the top 24%; developed strong grasp on data structures, algorithms, and problem-solving patterns.",
+    "Tracked coding consistency and skill growth using the Codolio Progress Tracker, showcasing DSA expertise and project-based learning capabilities.",
+    "Clinched 1st place in \"Electrothon 6.0\" at NIT Hamirpur among 80+ participating teams with over 500+ registrations in January 2024.",
+    "Earned a 2-star rating on CodeChef, indicating proficiency in competitive programming and C++ logical thinking."
+  ],
+  "files": [
+    {
+      "path": "src/registry/kaustubh-sharma-resume/resume.tsx",
+      "content": "// Resume component implementation will go here",
+      "type": "registry:component"
+    }
+  ],
+  "docs": "https://chanhdai.com/components/kaustubh-sharma-resume"
+}

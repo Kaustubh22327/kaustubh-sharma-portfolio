@@ -1,0 +1,25 @@
+export function KSWordmark(props: React.ComponentProps<"svg">) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 2048 256"
+      {...props}
+    >
+      {/* K letter */}
+      <path
+        fill="currentColor"
+        d="M64 256V0h128v96h128L64 256ZM320 160l192 96h128L448 160l256-96h-128L320 128V0H192v256Z"
+      />
+      {/* S letter */}
+      <path
+        fill="currentColor"
+        d="M640 256c-70.6 0-128-57.4-128-128s57.4-128 128-128c35.3 0 64 28.7 64 64s-28.7 64-64 64c-35.3 0-64 28.7-64 64s28.7 64 64 64c70.6 0 128-57.4 128-128s-57.4-128-128-128c-35.3 0-64-28.7-64-64s28.7-64 64-64c70.6 0 128 57.4 128 128s-57.4 128-128 128Z"
+      />
+    </svg>
+  );
+}
+
+export function getWordmarkSVG(color: string) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 2048 256"><path fill="${color}" d="M192 256H64v-64h128v64ZM448 64H320v128h128v64H256V0h192v64ZM64 192H0V64h64v128ZM512 192h-64V64h64v128ZM192 64H64V0h128v64ZM768 32h32v32h-32zM672 0h96v32h-96zM640 32h32v192h-32zM672 224h96v32h-96zM768 192h32v32h-32zM832 0h32v256h-32zM864 64h96v32h-96zM960 96h32v160h-32zM1056 64h96v32h-96zM1024 96h32v128h-32zM1056 224h64v32h-64zM1120 192h32v32h-32zM1152 64h32v192h-32zM1216 64h32v192h-32zM1248 64h96v32h-96zM1344 96h32v160h-32zM1408 0h32v256h-32zM1440 64h96v32h-96zM1536 96h32v160h-32zM1632 0h64v32h-64zM1696 32h32v32h-32zM1696 192h32v32h-32zM1728 64h32v128h-32zM1632 224h64v32h-64zM1600 0h32v256h-32zM1824 64h96v32h-96zM1792 96h32v128h-32zM1824 224h64v32h-64zM1888 192h32v32h-32zM1920 64h32v192h-32zM1984 64h32v32h-32zM2016 64h32v192h-32zM2016 0h32v32h-32z"/></svg>`;
+}
